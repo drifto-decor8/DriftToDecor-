@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DriftToDecor — We build the thrill</title>
+  <meta name="description" content="DriftToDecor crafts 3D dynamic masterpieces and motion-driven frames. Affordable. Original. Delivered across India." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><text x=%220%22 y=%2212%22 font-size=%2216%22>🎞️</text></svg>"> 
+  <style>
+    :root{
+      --bg:#0b0f12; --card:#0f1720; --muted:#9aa6b2; --accent:#ffb86b; --glass: rgba(255,255,255,0.04);
+      --maxw:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:linear-gradient(180deg,#06070a 0%, var(--bg) 100%);color:#e6eef6;-webkit-font-smoothing:antialiased}
+    .container{max-width:var(--maxw);margin:0 auto;padding:36px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#1f2937,#0b1220);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;margin-top:36px}
+    .hero h1{font-size:38px;margin:0 0 10px 0;line-height:1.02}
+    .hero p{color:var(--muted);margin:0 0 18px 0}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);padding:12px 18px;border-radius:10px;color:#071017;font-weight:700;border:none;cursor:pointer}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .stats{display:flex;gap:12px;margin-top:12px}
+    .stat{padding:10px 12px;border-radius:10px;background:var(--glass);text-align:center}
+    section{margin-top:48px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .gallery img{width:100%;height:190px;object-fit:cover;border-radius:10px}
+    .reviews .rev{padding:14px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    footer{margin-top:60px;padding:28px 0;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns:1fr}
+      nav a{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">D</div>
+        <div>
+          <div style="font-weight:800;letter-spacing:0.4px">DriftToDecor</div>
+          <div style="font-size:12px;color:var(--muted)">We build reality that decorates</div>
+        </div>
+      </div>
+      <nav class="card">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <div>
+        <h1>Ordinary frames are everywhere — but we build the extraordinary.</h1>
+        <p>At DriftToDecor, we craft 3D dynamic masterpieces powered by real components and performance-built artistry. Founded in 2025 — affordable, original, delivered across India.</p>
+        <div class="cta">
+          <button class="btn">Get a Quote</button>
+          <button class="btn ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Us</button>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div style="font-weight:800">2025</div>
+            <div style="font-size:12px;color:var(--muted)">Founded</div>
+          </div>
+          <div class="stat">
+            <div style="font-weight:800">Pan-India</div>
+            <div style="font-size:12px;color:var(--muted)">Delivery</div>
+          </div>
+          <div class="stat">
+            <div style="font-weight:800">Affordable</div>
+            <div style="font-size:12px;color:var(--muted)">Pricing</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:700;font-size:18px;margin-bottom:8px">We build the thrill — Over the frame</div>
+        <div style="color:var(--muted);margin-bottom:12px">✨ We build reality that decorates</div>
+        <img src="https://picsum.photos/seed/drift1/600/360" alt="product" style="width:100%;border-radius:10px;display:block;margin-bottom:12px">
+        <div style="display:flex;gap:8px">
+          <button class="btn" style="flex:1">Order Now</button>
+          <button class="btn ghost" style="flex:1">View Gallery</button>
+        </div>
+      </div>
+    </main>
+
+    <section id="about" class="card">
+      <h2>About DriftToDecor</h2>
+      <p style="color:var(--muted);margin-top:8px">At DriftToDecor, we craft 3D dynamic masterpieces powered by real components and performance-built artistry. Founded in 2025, our mission is to turn every wall into a showstopper — bold, unique, and full of motion. Affordable. Original. Delivered across India.</p>
+    </section>
+
+    <section id="products">
+      <h2>Our Products / Gallery</h2>
+      <div class="grid gallery" style="margin-top:12px">
+        <img src="https://picsum.photos/seed/frame1/800/600" alt="frame 1">
+        <img src="https://picsum.photos/seed/frame2/800/600" alt="frame 2">
+        <img src="https://picsum.photos/seed/frame3/800/600" alt="frame 3">
+        <img src="https://picsum.photos/seed/frame4/800/600" alt="frame 4">
+        <img src="https://picsum.photos/seed/frame5/800/600" alt="frame 5">
+        <img src="https://picsum.photos/seed/frame6/800/600" alt="frame 6">
+      </div>
+    </section>
+
+    <section id="reviews" class="card reviews">
+      <h2>Customer Reviews</h2>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px">
+        <div class="rev"><strong>Rahul S.</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">"Absolutely loved the motion-frame — transformed my living room into a gallery. Great price and fast delivery."</div></div>
+        <div class="rev"><strong>Meera K.</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">"Original idea and excellent build quality. The 3D effects are mesmerizing."</div></div>
+      </div>
+    </section>
+
+    <section id="story" class="card">
+      <h2>Our Story</h2>
+      <p style="color:var(--muted);margin-top:8px">DriftToDecor began in 2025 with a simple idea: make walls move hearts. We combine mechanical components, creative engineering and handcrafted finishes to produce dynamic frames that are conversation starters. Every piece is tested for durability and designed to be easy to mount.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Us</h2>
+      <p style="color:var(--muted);margin-top:8px">Email: <a href="mailto:artistassemble239@gmail.com">artistassemble239@gmail.com</a></p>
+      <p style="color:var(--muted);">Instagram: <a href="https://instagram.com/DriftToDecor" target="_blank">@DriftToDecor</a></p>
+      <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn" href="mailto:artistassemble239@gmail.com">Email Us</a>
+        <a class="btn ghost" href="https://instagram.com/DriftToDecor" target="_blank">Instagram</a>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>DriftToDecor</strong> — Affordable. Original. Delivered across India.
+          <div style="font-size:13px;color:var(--muted);margin-top:6px">Founded in 2025 • Email: artistassemble239@gmail.com</div>
+        </div>
+        <div style="color:var(--muted);font-size:13px">Made with ❤️ by DriftToDecor</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scrolling for nav links
+    document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',e=>{
+      e.preventDefault(); document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+    }));
+  </script>
+</body>
+</html>
